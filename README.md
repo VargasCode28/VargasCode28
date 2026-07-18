@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,50:111111,100:1f1f1f&text=LEONARDO%20VARGAS&fontColor=ffffff&fontSize=60&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20WEB%20ARCHITECT&descAlignY=58&descSize=22"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:000000,50:050505,100:111111&text=%3E%20LEONARDO%20VARGAS&fontColor=ffffff&fontSize=58&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=60&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=700&color=FFFFFF&center=true&vCenter=true&width=1000&lines=%3E+SYSTEM+ONLINE;LEONARDO+VARGAS+%7C+FULL+STACK+DEVELOPER;Building+Scalable+Web+Applications;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+TypeScript;Clean+Code+%7C+Modern+Architecture;Welcome+to+my+Digital+Workspace"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2200&pause=600&color=FFFFFF&center=true&vCenter=true&width=1000&lines=%5B+SYSTEM+BOOTING...+%5D;%3E+ACCESS+GRANTED;%3E+LEONARDO+VARGAS+ONLINE;%3E+FULL+STACK+DEVELOPER;%3E+BUILDING+MODERN+WEB+SYSTEMS;%3E+NEXT.js+%7C+NUXT.js+%7C+REACT;%3E+NESTJS+%7C+NODE.js+%7C+TYPESCRIPT"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=PROFILE%20VIEWS&style=for-the-badge&color=000000"/>
+<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=SYSTEM%20VISITS&style=for-the-badge&color=000000"/>
 
 </div>
 
@@ -15,21 +15,32 @@
 
 <div align="center">
 
-# 💻 Full Stack Developer
+# 🖥️ Full Stack Developer
 
-🚀 Building scalable, secure and modern web applications.
+`Code • Architecture • Innovation`
 
 </div>
 
 ---
 
-# 🚀 About Me
+# 🧬 About Me
 
-- 💻 Full Stack Developer specialized in JavaScript and TypeScript ecosystems.
-- ⚡ Creating modern, scalable and responsive applications.
-- 🧩 Focused on clean architecture, UI/UX and backend engineering.
-- 📚 Constantly learning new technologies and best practices.
-- 🎯 Passionate about building innovative software solutions.
+```text
+> Initializing developer profile...
+
+Name: Leonardo Vargas
+Role: Full Stack Developer
+
+Focus:
+- Modern Web Applications
+- Scalable Backend Systems
+- Clean Architecture
+- UI/UX Experiences
+- TypeScript Ecosystem
+
+Status:
+ONLINE ✓
+```
 
 ---
 
@@ -59,7 +70,7 @@
 
 # 🚀 Featured Projects
 
-## 📍 Route Management System
+## 🛰️ Route Management System
 
 Administrative platform focused on route optimization, crew management, authentication and dashboards.
 
@@ -69,9 +80,9 @@ Administrative platform focused on route optimization, crew management, authenti
 
 ---
 
-## 🎓 Biometric Attendance System
+## 🧠 Biometric Attendance System
 
-Facial recognition attendance system with authentication, user roles and secure access control.
+Facial recognition attendance system with secure authentication and role management.
 
 **Stack**
 
@@ -91,22 +102,24 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 # 📚 Currently Learning
 
-- 🐳 Docker & Containerization
-- ☁️ Cloud Deployment
-- ⚙️ CI/CD Pipelines
-- 🏗️ Software Architecture
-- 🚀 Performance Optimization
-- 📡 Microservices with NestJS
+```text
+[+] Docker & Containers
+[+] Cloud Deployment
+[+] CI/CD Automation
+[+] Software Architecture
+[+] Performance Optimization
+[+] Microservices with NestJS
+```
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=dark&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=dark&hide_border=true&bg_color=000000"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=dark&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=dark&hide_border=true&bg_color=000000"/>
 
 </div>
 
@@ -116,23 +129,23 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=VargasCode28&theme=dark&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=VargasCode28&theme=dark&hide_border=true&background=000000"/>
 
 </div>
 
 ---
 
-# 📈 Activity Graph
+# 📈 Activity Monitor
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VargasCode28&theme=github-dark"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VargasCode28&theme=github-dark&bg_color=000000&hide_border=true"/>
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 GitHub Achievements
 
 <div align="center">
 
@@ -147,7 +160,7 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 <div align="center">
 
 <a href="mailto:leonardo.developer404@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
@@ -166,6 +179,6 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 ## 🖤 Code • Learn • Build • Repeat
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:1f1f1f,100:000000&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:111111,100:000000&section=footer&animation=twinkling"/>
 
 </div>
