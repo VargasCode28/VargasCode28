@@ -1,38 +1,35 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Leonardo Vargas
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0ea5e9,100:2563eb&text=Leonardo%20Vargas&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1100&lines=Full+Stack+Developer;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+Express.js;TypeScript+%7C+TailwindCSS;MongoDB+%7C+MySQL+%7C+Firebase;Building+Modern+Web+Applications"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=1000&lines=👋+Welcome+to+my+GitHub;Full+Stack+Developer;Next.js+•+Nuxt.js+•+React+•+Vue.js;NestJS+•+Node.js+•+Express.js;TypeScript+•+TailwindCSS;Building+Modern+Web+Applications"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-
-<br><br>
-
-<a href="mailto:leonardo.developer404@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/VargasCode28">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=Profile%20Views&style=for-the-badge&color=2563EB"/>
 
 </div>
 
 ---
 
-# 🚀 About Me
+<div align="center">
 
-💻 **Full Stack Developer** passionate about building modern, scalable, and high-performance web applications.
+### 💻 Full Stack Developer
 
-I specialize in creating responsive and intuitive user interfaces using **Next.js**, **Nuxt.js**, **React**, **Vue.js**, **Tailwind CSS**, and **Bootstrap**, while developing secure and scalable backend services with **NestJS**, **Node.js**, and **Express.js**.
+🚀 Passionate about building scalable, secure, and modern web applications.
 
-I enjoy solving complex problems, designing clean architectures, optimizing databases, and continuously learning new technologies.
+</div>
+
+---
+
+## 🚀 About Me
+
+- 💻 Full Stack Developer focused on JavaScript & TypeScript technologies.
+- ⚡ Building fast, scalable, and responsive web applications.
+- 🧩 Passionate about clean architecture, UI/UX, and backend development.
+- 📚 Constantly learning new technologies and best practices.
+- 🎯 Open to collaborating on innovative software projects.
 
 ---
 
@@ -40,7 +37,7 @@ I enjoy solving complex problems, designing clean architectures, optimizing data
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=5"/>
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,linux,figma,postman,vscode&perline=7"/>
 
 </div>
 
@@ -48,59 +45,68 @@ I enjoy solving complex problems, designing clean architectures, optimizing data
 
 # ⚙️ Core Technologies
 
-| Frontend | Backend | Database | DevOps |
+| Frontend | Backend | Database | Tools |
 |-----------|----------|----------|---------|
 | Next.js | NestJS | MongoDB | Docker |
 | Nuxt.js | Node.js | MySQL | Git |
-| React | Express.js | Firebase | GitHub Actions |
-| Vue.js | REST API | | GitHub |
-| Tailwind CSS | JWT Authentication | | Postman |
-| Bootstrap | MVC Architecture | | VS Code |
-| TypeScript | Authentication | | Figma |
+| React | Express.js | Firebase | GitHub |
+| Vue.js | REST API | | GitHub Actions |
+| Tailwind CSS | JWT Authentication | | VS Code |
+| Bootstrap | MVC Architecture | | Postman |
+| TypeScript | Clean Architecture | | Figma |
 
 ---
 
 # 🚀 Featured Projects
 
 ### 📍 Route Management System
-Administrative platform for managing routes, drivers, work crews, and route optimization with role-based access.
 
-**Tech:** Nuxt.js • NestJS • TypeScript • MySQL
+Administrative platform for route optimization, crew management, authentication, and dashboards.
+
+**Stack**
+
+`Nuxt.js` `NestJS` `TypeScript` `MySQL`
 
 ---
 
 ### 🎓 Biometric Attendance System
-University attendance system using facial recognition, authentication, and role management.
 
-**Tech:** Vue.js • Express.js • MongoDB • Face Recognition
+Facial recognition attendance system with user roles and secure authentication.
+
+**Stack**
+
+`Vue.js` `Express.js` `MongoDB`
 
 ---
 
 ### 📦 Inventory Management System
-Modern inventory platform with authentication, dashboards, reports, and CRUD operations.
 
-**Tech:** Next.js • Node.js • MySQL
+Inventory platform with reports, dashboards, authentication, and CRUD operations.
+
+**Stack**
+
+`Next.js` `Node.js` `MySQL`
 
 ---
 
 # 📚 Currently Learning
 
 - 🐳 Docker & Containerization
-- ⚙️ CI/CD Pipelines
 - ☁️ Cloud Deployment
-- 🏗️ Clean Architecture
+- ⚙️ CI/CD
+- 🏗️ Software Architecture
 - 🚀 Performance Optimization
 - 📡 Microservices with NestJS
 
 ---
 
-# 📈 GitHub Statistics
+# 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -116,7 +122,7 @@ Modern inventory platform with authentication, dashboards, reports, and CRUD ope
 
 ---
 
-# 📊 Contribution Graph
+# 📈 Activity Graph
 
 <div align="center">
 
@@ -130,7 +136,7 @@ Modern inventory platform with authentication, dashboards, reports, and CRUD ope
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=algolia&margin-w=15&margin-h=15&column=4"/>
 
 </div>
 
@@ -146,7 +152,7 @@ Modern inventory platform with authentication, dashboards, reports, and CRUD ope
 
 ---
 
-# 🌎 Connect With Me
+# 🌐 Connect With Me
 
 <div align="center">
 
@@ -168,9 +174,7 @@ Modern inventory platform with authentication, dashboards, reports, and CRUD ope
 
 <div align="center">
 
-## 💙 Thanks for visiting my profile!
-
-### *"Code. Learn. Build. Repeat."* 🚀
+## 💙 "Code • Learn • Build • Repeat"
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,100:2563EB&section=footer"/>
 
