@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,linux,figma,postman,vscode&perline=7"/>
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=7"/>
 
 </div>
 
