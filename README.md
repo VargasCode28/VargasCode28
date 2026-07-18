@@ -1,9 +1,8 @@
-
 <div align="center">
 
 # 👋 Hi, I'm Leonardo Vargas
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;Nuxt.js+%7C+Vue.js+%7C+Node.js;TypeScript+%7C+MongoDB+%7C+MySQL;Building+Modern+Web+Applications;Always+Learning+New+Technologies"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+Express.js;TypeScript+%7C+MongoDB+%7C+MySQL;Building+Modern+Web+Applications"/>
 
 <br>
 
@@ -12,15 +11,15 @@
 <br><br>
 
 <a href="mailto:leonardo.developer404@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/VargasCode28">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -29,73 +28,57 @@
 
 # 🚀 About Me
 
-💻 Full Stack Developer passionate about creating modern and scalable web applications.
+💻 **Full Stack Developer** passionate about building modern, scalable, and high-performance web applications.
 
-I specialize in building responsive user interfaces using **Nuxt.js**, **Vue.js**, and **React**, while developing secure and efficient backend services with **Node.js** and **Express**.
+I specialize in creating responsive and intuitive user interfaces using **Next.js**, **Nuxt.js**, **React**, and **Vue.js**, while developing secure and scalable backend services with **NestJS**, **Node.js**, and **Express.js**.
 
-I enjoy solving complex problems, designing clean architectures, and continuously learning new technologies.
+I enjoy solving complex problems, designing clean architectures, optimizing databases, and continuously learning new technologies.
 
 ---
 
-# 🛠 Tech Stack
+# 💻 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nuxt,vue,react,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=6"/>
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=5"/>
 
 </div>
 
 ---
 
-# 💻 Skills
+# ⚙️ Core Technologies
 
-## Frontend
-
-- ⚡ Nuxt.js
-- ⚡ Vue.js
-- ⚡ React
-- ⚡ TypeScript
-- ⚡ JavaScript
-- ⚡ Bootstrap
-- ⚡ HTML5
-- ⚡ CSS3
+| Frontend | Backend | Database | DevOps |
+|-----------|----------|----------|---------|
+| Next.js | NestJS | MongoDB | Docker |
+| Nuxt.js | Node.js | MySQL | Git |
+| React | Express.js | Firebase | GitHub Actions |
+| Vue.js | REST API | | GitHub |
+| TypeScript | JWT Authentication | | Postman |
+| Bootstrap | Authentication | | Figma |
 
 ---
 
-## Backend
+# 🚀 Featured Projects
 
-- 🚀 Node.js
-- 🚀 Express.js
-- 🚀 REST APIs
-- 🚀 Authentication (JWT)
+### 📍 Route Management System
+Administrative platform for managing routes, drivers, and work crews with role-based access.
 
----
+### 🎓 Biometric Attendance System
+University attendance system using facial recognition, role management, and secure authentication.
 
-## Databases
-
-- MongoDB
-- MySQL
-- Firebase
+### 📦 Inventory Management System
+Inventory platform with authentication, dashboards, and CRUD operations.
 
 ---
 
-## DevOps & Tools
+# 📚 Currently Learning
 
-- Docker
-- Git
-- GitHub
-- GitHub Actions
-- Postman
-- Figma
-
----
-
-# 📌 Current Focus
-
-- 🔭 Developing management systems with scalable architectures.
-- 🌱 Learning Docker, CI/CD and software architecture.
-- 💡 Passionate about clean code and best practices.
-- 🤝 Open to collaborate on interesting projects.
+- 🐳 Docker & Containerization
+- ⚙️ CI/CD Pipelines
+- ☁️ Cloud Deployment
+- 🏗️ Software Architecture
+- 🚀 Performance Optimization
 
 ---
 
@@ -121,16 +104,6 @@ I enjoy solving complex problems, designing clean architectures, and continuousl
 
 ---
 
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=tokyonight&margin-w=15&margin-h=15&column=4"/>
-
-</div>
-
----
-
 # 📊 Contribution Graph
 
 <div align="center">
@@ -141,11 +114,19 @@ I enjoy solving complex problems, designing clean architectures, and continuousl
 
 ---
 
-# 🐍 Contributions Snake
+# 🏆 GitHub Trophies
 
 <div align="center">
 
-> **Activa el GitHub Action para que aparezca la serpiente automáticamente.**
+<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
 
 <img src="https://raw.githubusercontent.com/VargasCode28/VargasCode28/output/github-contribution-grid-snake-dark.svg"/>
 
@@ -153,18 +134,30 @@ I enjoy solving complex problems, designing clean architectures, and continuousl
 
 ---
 
-# 📫 Contact
+# 📫 Connect with Me
 
-- 📧 **Email:** leonardo.developer404@gmail.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/leonardo-vargas-3a8233287
-- 🐙 **GitHub:** https://github.com/VargasCode28
+<div align="center">
+
+<a href="mailto:leonardo.developer404@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/VargasCode28">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Thanks for visiting my profile!
+### 💙 Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0ea5e9,100:2563eb&section=footer"/>
 
 </div>
