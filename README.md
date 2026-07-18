@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Leonardo Vargas
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Full+Stack+Developer;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+Express.js;TypeScript+%7C+MongoDB+%7C+MySQL;Building+Modern+Web+Applications"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1100&lines=Full+Stack+Developer;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+Express.js;TypeScript+%7C+TailwindCSS;MongoDB+%7C+MySQL+%7C+Firebase;Building+Modern+Web+Applications"/>
 
 <br>
 
@@ -30,7 +30,7 @@
 
 💻 **Full Stack Developer** passionate about building modern, scalable, and high-performance web applications.
 
-I specialize in creating responsive and intuitive user interfaces using **Next.js**, **Nuxt.js**, **React**, and **Vue.js**, while developing secure and scalable backend services with **NestJS**, **Node.js**, and **Express.js**.
+I specialize in creating responsive and intuitive user interfaces using **Next.js**, **Nuxt.js**, **React**, **Vue.js**, **Tailwind CSS**, and **Bootstrap**, while developing secure and scalable backend services with **NestJS**, **Node.js**, and **Express.js**.
 
 I enjoy solving complex problems, designing clean architectures, optimizing databases, and continuously learning new technologies.
 
@@ -40,7 +40,7 @@ I enjoy solving complex problems, designing clean architectures, optimizing data
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=5"/>
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=5"/>
 
 </div>
 
@@ -54,21 +54,32 @@ I enjoy solving complex problems, designing clean architectures, optimizing data
 | Nuxt.js | Node.js | MySQL | Git |
 | React | Express.js | Firebase | GitHub Actions |
 | Vue.js | REST API | | GitHub |
-| TypeScript | JWT Authentication | | Postman |
-| Bootstrap | Authentication | | Figma |
+| Tailwind CSS | JWT Authentication | | Postman |
+| Bootstrap | MVC Architecture | | VS Code |
+| TypeScript | Authentication | | Figma |
 
 ---
 
 # 🚀 Featured Projects
 
 ### 📍 Route Management System
-Administrative platform for managing routes, drivers, and work crews with role-based access.
+Administrative platform for managing routes, drivers, work crews, and route optimization with role-based access.
+
+**Tech:** Nuxt.js • NestJS • TypeScript • MySQL
+
+---
 
 ### 🎓 Biometric Attendance System
-University attendance system using facial recognition, role management, and secure authentication.
+University attendance system using facial recognition, authentication, and role management.
+
+**Tech:** Vue.js • Express.js • MongoDB • Face Recognition
+
+---
 
 ### 📦 Inventory Management System
-Inventory platform with authentication, dashboards, and CRUD operations.
+Modern inventory platform with authentication, dashboards, reports, and CRUD operations.
+
+**Tech:** Next.js • Node.js • MySQL
 
 ---
 
@@ -77,8 +88,9 @@ Inventory platform with authentication, dashboards, and CRUD operations.
 - 🐳 Docker & Containerization
 - ⚙️ CI/CD Pipelines
 - ☁️ Cloud Deployment
-- 🏗️ Software Architecture
+- 🏗️ Clean Architecture
 - 🚀 Performance Optimization
+- 📡 Microservices with NestJS
 
 ---
 
@@ -134,7 +146,7 @@ Inventory platform with authentication, dashboards, and CRUD operations.
 
 ---
 
-# 📫 Connect with Me
+# 🌎 Connect With Me
 
 <div align="center">
 
@@ -156,8 +168,10 @@ Inventory platform with authentication, dashboards, and CRUD operations.
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+## 💙 Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0ea5e9,100:2563eb&section=footer"/>
+### *"Code. Learn. Build. Repeat."* 🚀
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,100:2563EB&section=footer"/>
 
 </div>
