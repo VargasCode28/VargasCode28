@@ -1,12 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,40:064e3b,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00FF41&fontSize=60&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20WEB%20ARCHITECT&descAlignY=58&descSize=22"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,50:1e293b,100:2563eb&text=LEONARDO%20VARGAS&fontColor=ffffff&fontSize=60&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20WEB%20ARCHITECT&descAlignY=58&descSize=22"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=1000&lines=%3E+SYSTEM+ONLINE;LEONARDO+VARGAS+%7C+FULL+STACK+DEVELOPER;Building+Scalable+Web+Applications;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+TypeScript;Clean+Code+%7C+Modern+Architecture;Welcome+to+my+Digital+Workspace"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=700&color=38BDF8&center=true&vCenter=true&width=1000&lines=%3E+SYSTEM+ONLINE;LEONARDO+VARGAS+%7C+FULL+STACK+DEVELOPER;Building+Scalable+Web+Applications;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+TypeScript;Clean+Code+%7C+Modern+Architecture;Welcome+to+my+Digital+Workspace"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=PROFILE%20VIEWS&style=for-the-badge&color=16A34A"/>
+<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=PROFILE%20VIEWS&style=for-the-badge&color=2563EB"/>
 
 </div>
 
@@ -25,9 +26,9 @@
 # 🚀 About Me
 
 - 💻 Full Stack Developer specialized in JavaScript and TypeScript ecosystems.
-- ⚡ Creating scalable, responsive and high-performance applications.
-- 🧩 Focused on clean architecture, UI/UX and backend engineering.
-- 📚 Constantly improving my skills with modern technologies.
+- ⚡ Developing modern, scalable and responsive applications.
+- 🧩 Passionate about clean architecture, UI/UX and backend engineering.
+- 📚 Always learning new technologies and improving my skills.
 - 🎯 Interested in creating innovative software solutions.
 
 ---
@@ -150,11 +151,11 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 </a>
 
 <a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/VargasCode28">
-<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -163,8 +164,8 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 <div align="center">
 
-## 💚 Code • Learn • Build • Repeat
+## 💙 Code • Learn • Build • Repeat
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:16a34a,100:020617&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:2563eb,100:020617&section=footer&animation=twinkling"/>
 
 </div>
