@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0ea5e9,100:2563eb&text=Leonardo%20Vargas&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60"/>
@@ -14,19 +15,19 @@
 
 <div align="center">
 
-### 💻 Full Stack Developer
+# 💻 Full Stack Developer
 
-🚀 Passionate about building scalable, secure, and modern web applications.
+🚀 Building scalable, secure and modern web applications.
 
 </div>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 💻 Full Stack Developer focused on JavaScript & TypeScript technologies.
-- ⚡ Building fast, scalable, and responsive web applications.
-- 🧩 Passionate about clean architecture, UI/UX, and backend development.
+- 💻 Full Stack Developer specialized in JavaScript and TypeScript ecosystems.
+- ⚡ Creating modern, scalable and responsive applications.
+- 🧩 Passionate about clean architecture, backend development and UI/UX.
 - 📚 Constantly learning new technologies and best practices.
 - 🎯 Open to collaborating on innovative software projects.
 
@@ -45,7 +46,7 @@
 # ⚙️ Core Technologies
 
 | Frontend | Backend | Database | Tools |
-|-----------|----------|----------|---------|
+|---|---|---|---|
 | Next.js | NestJS | MongoDB | Docker |
 | Nuxt.js | Node.js | MySQL | Git |
 | React | Express.js | Firebase | GitHub |
@@ -58,9 +59,9 @@
 
 # 🚀 Featured Projects
 
-### 📍 Route Management System
+## 📍 Route Management System
 
-Administrative platform for route optimization, crew management, authentication, and dashboards.
+Administrative platform for route optimization, crew management, authentication and dashboards.
 
 **Stack**
 
@@ -68,19 +69,19 @@ Administrative platform for route optimization, crew management, authentication,
 
 ---
 
-### 🎓 Biometric Attendance System
+## 🎓 Biometric Attendance System
 
-Facial recognition attendance system with user roles and secure authentication.
+Facial recognition attendance system with secure authentication and role management.
 
 **Stack**
 
-`Vue.js` `Express.js` `MongoDB`
+`Vue.js` `Express.js` `MongoDB` `TypeScript`
 
 ---
 
-### 📦 Inventory Management System
+## 📦 Inventory Management System
 
-Inventory platform with reports, dashboards, authentication, and CRUD operations.
+Inventory platform with reports, dashboards, authentication and CRUD operations.
 
 **Stack**
 
@@ -92,7 +93,7 @@ Inventory platform with reports, dashboards, authentication, and CRUD operations
 
 - 🐳 Docker & Containerization
 - ☁️ Cloud Deployment
-- ⚙️ CI/CD
+- ⚙️ CI/CD Pipelines
 - 🏗️ Software Architecture
 - 🚀 Performance Optimization
 - 📡 Microservices with NestJS
@@ -115,7 +116,7 @@ Inventory platform with reports, dashboards, authentication, and CRUD operations
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VargasCode28&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=VargasCode28&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -125,27 +126,7 @@ Inventory platform with reports, dashboards, authentication, and CRUD operations
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VargasCode28&theme=tokyo-night"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=algolia&margin-w=15&margin-h=15&column=4"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/VargasCode28/VargasCode28/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VargasCode28&theme=github-dark"/>
 
 </div>
 
@@ -173,7 +154,7 @@ Inventory platform with reports, dashboards, authentication, and CRUD operations
 
 <div align="center">
 
-## 💙 "Code • Learn • Build • Repeat"
+## 💙 Code • Learn • Build • Repeat
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,100:2563EB&section=footer"/>
 
