@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Leonardo Vargas
@@ -74,10 +73,10 @@ Docker & Containerization · Cloud Deployment · CI/CD · Software Architecture 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=radical&hide_border=true&hide_title=true&count_private=false" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=radical&hide_border=true&hide_title=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=radical&hide_border=true&count_private=false" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VargasCode28&theme=radical&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=VargasCode28&theme=radical&hide_border=true" alt="GitHub streak" />
 
 </div>
 
