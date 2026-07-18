@@ -1,7 +1,8 @@
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00ff41&fontSize=55&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=60"/>
-type=waving&height=260&color=0:0ea5e9,100:2563eb&text=Leonardo%20Vargas&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=1000&lines=%3E+SYSTEM+ONLINE;LEONARDO+VARGAS+%7C+FULL+STACK+DEVELOPER;Building+Scalable+Web+Applications;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+TypeScript;Clean+Code+%7C+Modern+Architecture;Welcome+to+my+Digital+Workspace"/>
+
+type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00ff41&fontSize=55&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=60"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=1000&lines=👋+Welcome+to+my+GitHub;Full+Stack+Developer;Next.js+•+Nuxt.js+•+React+•+Vue.js;NestJS+•+Node.js+•+Express.js;TypeScript+•+TailwindCSS;Building+Modern+Web+Applications"/>
 
