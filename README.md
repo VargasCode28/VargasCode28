@@ -1,7 +1,7 @@
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0ea5e9,100:2563eb&text=Leonardo%20Vargas&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00ff41&fontSize=55&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=60"/>
+type=waving&height=260&color=0:0ea5e9,100:2563eb&text=Leonardo%20Vargas&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=1000&lines=👋+Welcome+to+my+GitHub;Full+Stack+Developer;Next.js+•+Nuxt.js+•+React+•+Vue.js;NestJS+•+Node.js+•+Express.js;TypeScript+•+TailwindCSS;Building+Modern+Web+Applications"/>
 
