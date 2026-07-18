@@ -14,7 +14,8 @@ I enjoy creating fast and intuitive user interfaces with Nuxt.js and Vue.js, whi
 Currently improving my skills in software architecture, databases and cloud technologies.
 
 
-📬 **Reach me at:** [lv9334889@gmail.com](mailto:lv9334889@gmail.com)
+📬 **Reach me at:** leonardo.developer404@gmail.com
+
 
 ---
 
