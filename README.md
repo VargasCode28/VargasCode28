@@ -5,8 +5,14 @@
 # Hi there, Welcome to my GitHub 👋
 
 
-## 👤 About Me
-My work focuses on transforming complex requirements into robust and efficient systems. I specialize in the JavaScript ecosystem, applying **minimalist UI/UX** standards and database optimization.
+## 👋 About Me
+
+I'm a Full Stack Developer focused on building modern, scalable web applications.
+
+I enjoy creating fast and intuitive user interfaces with Nuxt.js and Vue.js, while developing secure and efficient backend services using Node.js and Express.
+
+Currently improving my skills in software architecture, databases and cloud technologies.
+
 
 📬 **Reach me at:** [lv9334889@gmail.com](mailto:lv9334889@gmail.com)
 
