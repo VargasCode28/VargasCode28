@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:000000,50:050505,100:111111&text=%3E%20LEONARDO%20VARGAS&fontColor=ffffff&fontSize=58&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=60&descSize=20"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=330&color=0:000000,100:000000&text=%3E_LEONARDO_VARGAS&fontColor=ffffff&fontSize=62&animation=twinkling&fontAlignY=35&desc=FULL_STACK_DEVELOPER&descAlignY=60&descSize=22"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=25&duration=2200&pause=600&color=FFFFFF&center=true&vCenter=true&width=1000&lines=%5B+SYSTEM+BOOTING...+%5D;%3E+ACCESS+GRANTED;%3E+LEONARDO+VARGAS+ONLINE;%3E+FULL+STACK+DEVELOPER;%3E+BUILDING+MODERN+WEB+SYSTEMS;%3E+NEXT.js+%7C+NUXT.js+%7C+REACT;%3E+NESTJS+%7C+NODE.js+%7C+TYPESCRIPT"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=25&duration=1500&pause=400&color=FFFFFF&center=true&vCenter=true&width=1000&lines=%3E+connecting+to+developer+core...;%3E+loading+Leonardo_Vargas.exe;%3E+initializing+full_stack_environment...;%3E+const+developer+%3D+%22Leonardo%22;%3E+function+buildFuture()%7B+code();+create();+learn();+%7D;%3E+Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;%3E+NestJS+%7C+Node.js+%7C+TypeScript;%3E+system+ready+%E2%9C%93"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=SYSTEM%20VISITS&style=for-the-badge&color=000000"/>
+<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=SYSTEM%20ACCESS&style=for-the-badge&color=000000"/>
 
 </div>
 
@@ -25,21 +25,25 @@
 
 # 🧬 About Me
 
-```text
-> Initializing developer profile...
+```javascript
+const developer = {
+    name: "Leonardo Vargas",
+    role: "Full Stack Developer",
+    technologies: [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue.js",
+        "Next.js",
+        "Nuxt.js",
+        "Node.js",
+        "NestJS"
+    ],
+    mindset: "Build scalable software",
+    status: "ONLINE"
+};
 
-Name: Leonardo Vargas
-Role: Full Stack Developer
-
-Focus:
-- Modern Web Applications
-- Scalable Backend Systems
-- Clean Architecture
-- UI/UX Experiences
-- TypeScript Ecosystem
-
-Status:
-ONLINE ✓
+console.log(developer);
 ```
 
 ---
@@ -72,31 +76,60 @@ ONLINE ✓
 
 ## 🛰️ Route Management System
 
-Administrative platform focused on route optimization, crew management, authentication and dashboards.
+```bash
+> project.route_management
 
-**Stack**
+Features:
+✓ Route optimization
+✓ Crew management
+✓ Authentication
+✓ Administrative dashboards
 
-`Nuxt.js` `NestJS` `TypeScript` `MySQL`
+Stack:
+Nuxt.js
+NestJS
+TypeScript
+MySQL
+```
 
 ---
 
 ## 🧠 Biometric Attendance System
 
-Facial recognition attendance system with secure authentication and role management.
+```bash
+> project.biometric_system
 
-**Stack**
+Features:
+✓ Facial recognition
+✓ User roles
+✓ Secure authentication
+✓ Attendance management
 
-`Vue.js` `Express.js` `MongoDB` `TypeScript`
+Stack:
+Vue.js
+Express.js
+MongoDB
+TypeScript
+```
 
 ---
 
 ## 📦 Inventory Management System
 
-Inventory platform with dashboards, reports, authentication and CRUD operations.
+```bash
+> project.inventory_platform
 
-**Stack**
+Features:
+✓ Dashboard analytics
+✓ CRUD operations
+✓ Reports
+✓ Authentication
 
-`Next.js` `Node.js` `MySQL`
+Stack:
+Next.js
+Node.js
+MySQL
+```
 
 ---
 
@@ -160,15 +193,15 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 <div align="center">
 
 <a href="mailto:leonardo.developer404@gmail.com">
-<img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/leonardo-vargas-3a8233287">
-<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/VargasCode28">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -177,8 +210,8 @@ Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 <div align="center">
 
-## 🖤 Code • Learn • Build • Repeat
+## 🖤 Code • Create • Evolve
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:111111,100:000000&section=footer&animation=twinkling"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,100:000000&section=footer&animation=twinkling"/>
 
 </div>
