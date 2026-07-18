@@ -1,14 +1,12 @@
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:020617,40:064e3b,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00FF41&fontSize=60&animation=twinkling&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20WEB%20ARCHITECT&descAlignY=58&descSize=22"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=26&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=1000&lines=%3E+SYSTEM+ONLINE;LEONARDO+VARGAS+%7C+FULL+STACK+DEVELOPER;Building+Scalable+Web+Applications;Next.js+%7C+Nuxt.js+%7C+React+%7C+Vue.js;NestJS+%7C+Node.js+%7C+TypeScript;Clean+Code+%7C+Modern+Architecture;Welcome+to+my+Digital+Workspace"/>
-
-type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColor=00ff41&fontSize=55&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=60"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=1000&lines=👋+Welcome+to+my+GitHub;Full+Stack+Developer;Next.js+•+Nuxt.js+•+React+•+Vue.js;NestJS+•+Node.js+•+Express.js;TypeScript+•+TailwindCSS;Building+Modern+Web+Applications"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=Profile%20Views&style=for-the-badge&color=2563EB"/>
+<img src="https://komarev.com/ghpvc/?username=VargasCode28&label=PROFILE%20VIEWS&style=for-the-badge&color=16A34A"/>
 
 </div>
 
@@ -27,10 +25,10 @@ type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColo
 # 🚀 About Me
 
 - 💻 Full Stack Developer specialized in JavaScript and TypeScript ecosystems.
-- ⚡ Creating modern, scalable and responsive applications.
-- 🧩 Passionate about clean architecture, backend development and UI/UX.
-- 📚 Constantly learning new technologies and best practices.
-- 🎯 Open to collaborating on innovative software projects.
+- ⚡ Creating scalable, responsive and high-performance applications.
+- 🧩 Focused on clean architecture, UI/UX and backend engineering.
+- 📚 Constantly improving my skills with modern technologies.
+- 🎯 Interested in creating innovative software solutions.
 
 ---
 
@@ -62,7 +60,7 @@ type=waving&height=260&color=0:020617,100:16a34a&text=LEONARDO%20VARGAS&fontColo
 
 ## 📍 Route Management System
 
-Administrative platform for route optimization, crew management, authentication and dashboards.
+Administrative platform focused on route optimization, crew management, authentication and dashboards.
 
 **Stack**
 
@@ -72,7 +70,7 @@ Administrative platform for route optimization, crew management, authentication 
 
 ## 🎓 Biometric Attendance System
 
-Facial recognition attendance system with secure authentication and role management.
+Facial recognition attendance system with authentication, user roles and secure access control.
 
 **Stack**
 
@@ -82,7 +80,7 @@ Facial recognition attendance system with secure authentication and role managem
 
 ## 📦 Inventory Management System
 
-Inventory platform with reports, dashboards, authentication and CRUD operations.
+Inventory platform with dashboards, reports, authentication and CRUD operations.
 
 **Stack**
 
@@ -133,6 +131,16 @@ Inventory platform with reports, dashboards, authentication and CRUD operations.
 
 ---
 
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=VargasCode28&theme=algolia&margin-w=15&margin-h=15&column=4"/>
+
+</div>
+
+---
+
 # 🌐 Connect With Me
 
 <div align="center">
@@ -146,7 +154,7 @@ Inventory platform with reports, dashboards, authentication and CRUD operations.
 </a>
 
 <a href="https://github.com/VargasCode28">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </div>
@@ -155,8 +163,8 @@ Inventory platform with reports, dashboards, authentication and CRUD operations.
 
 <div align="center">
 
-## 💙 Code • Learn • Build • Repeat
+## 💚 Code • Learn • Build • Repeat
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:06B6D4,100:2563EB&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:16a34a,100:020617&section=footer&animation=twinkling"/>
 
 </div>
