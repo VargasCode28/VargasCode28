@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Leonardo Vargas
@@ -41,7 +42,7 @@ Full Stack Developer focused on building modern web applications, with experienc
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,bootstrap,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
 
 </div>
 
@@ -73,10 +74,10 @@ Docker & Containerization · Cloud Deployment · CI/CD · Software Architecture 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=default&hide_border=true&hide_title=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=default&hide_border=true&hide_title=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VargasCode28&show_icons=true&theme=radical&hide_border=true&hide_title=true&count_private=false" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VargasCode28&layout=compact&theme=radical&hide_border=true&hide_title=true" alt="Top languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=VargasCode28&theme=default&hide_border=true" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=VargasCode28&theme=radical&hide_border=true" alt="GitHub streak" />
 
 </div>
 
