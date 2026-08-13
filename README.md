@@ -41,7 +41,7 @@ Full Stack Developer focused on building modern web applications, with experienc
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,bootstrap,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,github,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,bootstrap,nestjs,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
 
 </div>
 
