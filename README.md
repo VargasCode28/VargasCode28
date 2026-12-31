@@ -51,9 +51,13 @@ Stack: Vue 3 · Node.js · Express.js · MongoDB · Pinia · Bootstrap 5
 
 🔗 View Repository
 
-### Biometric Attendance System
-Attendance tracking system with facial recognition, user roles, and secure authentication.
-**Stack:** Vue.js · Express.js · MongoDB
+### GestA | AI-Powered Personal Management Platform
+
+Full-stack personal management platform combining task organization, business operations, inventory tracking, and English learning. Features AI-powered task assistance, an interactive English coach, user authentication, and personalized dashboards.
+
+Stack: Nuxt 4 · Vue 3 · TypeScript · PostgreSQL · Pinia · Google Gemini
+
+🔗 View Repository
 
 ### Inventory Management System
 Inventory platform with reports, dashboards, authentication, and full CRUD operations.
