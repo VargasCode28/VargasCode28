@@ -16,12 +16,7 @@ I build scalable, secure web applications with clean architecture, using the mod
 
 ## About Me
 
-Full Stack Developer focused on building modern web applications, with experience across frontend, backend, and clean, scalable architecture design. Interested in best practices, performance, and user experience, with a constant focus on learning and improvement.
-
-- End-to-end development: from UI to API to database
-- Focus on maintainable code, clean architecture, and best practices
-- Experience implementing secure authentication (JWT) and REST APIs
-- Continuous learning in containers, CI/CD, and microservice architectures
+Frontend Developer with Full Stack experience, focused on building modern, scalable, and user-friendly web applications. Experienced in frontend and backend development, REST APIs, authentication, and database integration. Passionate about clean code, performance, and delivering high-quality user experiences. 
 
 ---
 
