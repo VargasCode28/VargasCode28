@@ -4,8 +4,7 @@
 
 ### Frontend Developer | FullStack Experience
 
-I build scalable, secure web applications with clean architecture, using the modern Next.js, Nuxt.js, NestJS, and Node.js ecosystem.
-
+Frontend Developer specializing in React, Vue.js, and TypeScript, building modern, responsive, and scalable web applications with a strong focus on performance, clean architecture, and user experience.
 [![Gmail](https://img.shields.io/badge/Email-leonardo.developer404%40gmail.com-2563EB?style=flat-square&logo=gmail&logoColor=white)](mailto:leonardo.developer404@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonardo%20Vargas-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-vargas-3a8233287)
 [![GitHub](https://img.shields.io/badge/GitHub-VargasCode28-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VargasCode28)
