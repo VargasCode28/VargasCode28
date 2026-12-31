@@ -59,11 +59,15 @@ Stack: Nuxt 4 · Vue 3 · TypeScript · PostgreSQL · Pinia · Google Gemini
 
 🔗 View Repository
 
-### Inventory Management System
-Inventory platform with reports, dashboards, authentication, and full CRUD operations.
-**Stack:** Next.js · Node.js · MySQL
+### TitanFit | Sports E-commerce Platform
 
----
+Full-stack e-commerce platform for sports equipment and nutrition products. Features a filterable product catalog, shopping cart, product administration, and database integration using Next.js App Router and React Context.
+
+Stack: React · Next.js · TypeScript · PostgreSQL
+
+🔗 Repository: agrega aquí el enlace cuando lo tengas disponible.
+
+
 
 ## Currently Learning
 
