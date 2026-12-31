@@ -43,7 +43,6 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 ---
 
 ## Featured Projects
-
 ### ContruSoft | Tool & Inventory Management System
 
 Full-stack application for managing tools, equipment loans, and returns. Features role-based authentication (Admin/Worker), inventory management, loan tracking, and Excel/PDF reporting.
