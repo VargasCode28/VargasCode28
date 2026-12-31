@@ -65,8 +65,7 @@ Full-stack e-commerce platform for sports equipment and nutrition products. Feat
 
 Stack: React · Next.js · TypeScript · PostgreSQL
 
-🔗[View Repository](URL_DEL_REPOSITORIO)
-
+🔗[View Repository](https://github.com/VargasCode28/TitanFit)
 
 ## 
 Advanced TypeScript · Frontend Architecture · Web Performance & Accessibility · Docker & Containerization · CI/CD · Cloud Deployment
