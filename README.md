@@ -49,7 +49,7 @@ Full-stack application for managing tools, equipment loans, and returns. Feature
 
 Stack: Vue 3 · TypeScript · Node.js · Express.js · MongoDB · JWT · Google Gemini
 
-🔗 View Repository
+🔗[View Repository](https://github.com/VargasCode28/GestionBodega)
 
 ### GestA | AI-Powered Personal Management Platform
 
@@ -57,7 +57,7 @@ Full-stack personal management platform combining task organization, business op
 
 Stack: Nuxt 4 · Vue 3 · TypeScript · PostgreSQL · Pinia · Google Gemini
 
-🔗 View Repository
+🔗[View Repository](https://github.com/VargasCode28/GestA)
 
 ### TitanFit | Sports E-commerce Platform
 
@@ -65,8 +65,7 @@ Full-stack e-commerce platform for sports equipment and nutrition products. Feat
 
 Stack: React · Next.js · TypeScript · PostgreSQL
 
-🔗 Repository: agrega aquí el enlace cuando lo tengas disponible.
-
+🔗[View Repository](URL_DEL_REPOSITORIO)
 
 
 ## 
