@@ -36,7 +36,7 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,bootstrap,nodejs,express,typescript,javascript,mongodb,mysql,firebase,docker,git,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,nuxt,react,vue,tailwind,bootstrap,nodejs,express,typescript,mongodb,mysql,firebase,docker,git,githubactions,figma,postman,vscode&perline=8" alt="Tech stack" />
 
 </div>
 
