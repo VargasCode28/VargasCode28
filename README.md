@@ -44,9 +44,13 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 
 ## Featured Projects
 
-### Route Management System
-Administrative platform for route optimization, staff management, authentication, and control dashboards.
-**Stack:** Nuxt.js · NestJS · TypeScript · MySQL
+### ContruSoft | Tool & Inventory Management System
+
+Full-stack application for managing tools, equipment loans, and returns. Features role-based authentication (Admin/Worker), inventory management, loan tracking, and Excel/PDF reporting.
+
+Stack: Vue 3 · Node.js · Express.js · MongoDB · Pinia · Bootstrap 5
+
+🔗 View Repository
 
 ### Biometric Attendance System
 Attendance tracking system with facial recognition, user roles, and secure authentication.
