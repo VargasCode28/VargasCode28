@@ -2,7 +2,7 @@
 
 # Leonardo Vargas
 
-### Frontend Developer  |  FullStack Experience
+### Frontend Developer  |  Full Stack Experience
 
 Frontend Developer specializing in React, Vue.js, and TypeScript, building modern, responsive, and scalable web applications with a strong focus on performance, clean architecture, and user experience.
 
