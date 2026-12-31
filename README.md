@@ -23,7 +23,7 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 ## Tech Stack
 
 **Frontend**
-`Next.js` `Nuxt.js` `React` `Vue.js` `TypeScript` `JavaScript` `Tailwind CSS` `Bootstrap`
+`React.js` `Typescript` `Vue.js` `Next.js` `Nuxt.js` `Tailwind CSS` `Bootstrap`
 
 **Backend**
 `NestJS` `Node.js` `Express.js` `REST API` `JWT Authentication` `MVC / Clean Architecture`
