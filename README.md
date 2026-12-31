@@ -69,11 +69,8 @@ Stack: React · Next.js · TypeScript · PostgreSQL
 
 
 
-## Currently Learning
+## Advanced TypeScript · Frontend Architecture · Web Performance & Accessibility · Docker & Containerization · CI/CD · Cloud Deployment
 
-Docker & Containerization · Cloud Deployment · CI/CD · Software Architecture · Performance Optimization · Microservices with NestJS
-
----
 
 ## GitHub Stats
 
