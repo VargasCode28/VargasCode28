@@ -69,7 +69,8 @@ Stack: React · Next.js · TypeScript · PostgreSQL
 
 
 
-## Advanced TypeScript · Frontend Architecture · Web Performance & Accessibility · Docker & Containerization · CI/CD · Cloud Deployment
+## 
+Advanced TypeScript · Frontend Architecture · Web Performance & Accessibility · Docker & Containerization · CI/CD · Cloud Deployment
 
 
 ## GitHub Stats
