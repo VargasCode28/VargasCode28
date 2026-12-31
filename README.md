@@ -43,11 +43,11 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 ---
 
 ## Featured Projects
-### ContruSoft | Tool & Inventory Management System
+### Gestion Bodega | AI-Powered Tool Management System
 
-Full-stack application for managing tools, equipment loans, and returns in warehouses and workshops. Features inventory tracking, role-based authentication (ADMIN/WORKER), and secure REST APIs.
+Full-stack application for managing tools, equipment loans, and returns. Features role-based authentication (ADMIN/WORKER), inventory tracking, secure REST APIs, and an AI-powered assistant integrated with Google Gemini.
 
-Stack: Vue 3 · TypeScript · Node.js · Express.js · MongoDB · JWT
+Stack: Vue 3 · TypeScript · Node.js · Express.js · MongoDB · JWT · Google Gemini
 
 🔗 View Repository
 
