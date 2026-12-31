@@ -45,9 +45,9 @@ Frontend Developer with Full Stack experience, focused on building modern, scala
 ## Featured Projects
 ### ContruSoft | Tool & Inventory Management System
 
-Full-stack application for managing tools, equipment loans, and returns. Features role-based authentication (Admin/Worker), inventory management, loan tracking, and Excel/PDF reporting.
+Full-stack application for managing tools, equipment loans, and returns in warehouses and workshops. Features inventory tracking, role-based authentication (ADMIN/WORKER), and secure REST APIs.
 
-Stack: Vue 3 · Node.js · Express.js · MongoDB · Pinia · Bootstrap 5
+Stack: Vue 3 · TypeScript · Node.js · Express.js · MongoDB · JWT
 
 🔗 View Repository
 
