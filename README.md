@@ -2,7 +2,7 @@
 
 # Leonardo Vargas
 
-### Full Stack Developer — JavaScript & TypeScript
+### Frontend Developer | FullStack Experience
 
 I build scalable, secure web applications with clean architecture, using the modern Next.js, Nuxt.js, NestJS, and Node.js ecosystem.
 
